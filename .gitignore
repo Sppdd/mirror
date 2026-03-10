@@ -1,0 +1,7 @@
+adk.txt
+.env
+.venv
+.venv3.10
+
+server/test_ws.py
+server/service-account.json 

@@ -1,0 +1,18 @@
+# .env.example
+# Copy this file to .env and fill in your values
+
+# We use Vertex AI instead of Google AI Studio for production-ready models
+GOOGLE_GENAI_USE_VERTEXAI="1"
+
+# The Google Cloud project ID where the Vertex AI API is enabled
+# You can find this in the Google Cloud Console
+GOOGLE_CLOUD_PROJECT="default-project-id"
+
+# The Google Cloud region for your Vertex AI configuration 
+# Live Multimodal API typically runs well in "us-central1"
+GOOGLE_CLOUD_LOCATION="us-central1"
+
+# You also need application default credentials (ADC) configured in the background:
+# Run: gcloud auth application-default login
+# Alternatively, point directly to a Service Account JSON file for a non-local prod deployment:
+# GOOGLE_APPLICATION_CREDENTIALS="/path/to/key.json"
